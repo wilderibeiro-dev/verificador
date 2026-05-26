@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificador de Produtos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Verificador de Produtos</h1>
+
+    <section class="card">
+      <h2>Cadastro Manual</h2>
+
+      <input type="text" id="lote" placeholder="Lote">
+      <input type="text" id="fabricacao" placeholder="Fabricação">
+      <input type="text" id="validade" placeholder="Validade">
+
+      <button onclick="salvarProduto()">Salvar Produto</button>
+    </section>
+
+    <section class="card">
+      <h2>Leitura com Câmera</h2>
+
+      <input type="file" accept="image/*" capture="environment" id="cameraInput">
+
+      <button onclick="processarImagem()">Ler Dados</button>
+
+      <div id="resultado"></div>
+    </section>
+
+    <section class="card">
+      <h2>Produtos Cadastrados</h2>
+      <ul id="listaProdutos"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
